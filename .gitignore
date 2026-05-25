@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+*.egg-info/
+*.egg
+dist/
+build/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Graphify output (generated)
+demo_out/
+demo_out_semantic/
+demo_out_watch/
+sample_repo/graphify-out/
+
+# Pytest
+.pytest_cache/
+
+# NumPy/embeddings
+*.npy
